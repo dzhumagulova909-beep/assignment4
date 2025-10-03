@@ -1,0 +1,32 @@
+/* Navbar */
+.navbar-custom {
+  background-color: orange;
+}
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+  color: white;
+}
+.navbar-custom .nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+.footer-custom {
+  background-color: orange;
+  color: white;
+}
+
+/* Карточки */
+.card {
+  border-radius: 10px;
+}
+
+/* Адаптивные шрифты для мобильных */
+@media (max-width: 576px) {
+  h1, h4, h5 {
+    font-size: 90%;
+  }
+  p, li {
+    font-size: 85%;
+  }
+}

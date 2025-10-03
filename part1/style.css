@@ -1,0 +1,61 @@
+h1 {
+  font-size: 36px;
+  color: #800020; /* бордовый */
+}
+
+h2 {
+  font-size: 28px;
+  color: darkblue;
+}
+
+h3 {
+  font-size: 22px;
+  color: teal;
+}
+
+p {
+  font-size: 18px;
+  color: #333; /* тёмно-серый для текста */
+}
+
+blockquote {
+  font-style: italic;
+  color: #A52A2A; /* светло-бордовый */
+}
+
+ul li {
+  color: darkgreen;
+}
+
+
+/* Контейнер */
+.container {
+  display: flex;
+  gap: 10px;
+}
+
+/* Коробки */
+.box {
+  background: #800020;
+  color: white;
+  padding: 40px;
+  flex: 1;
+  text-align: center;
+}
+
+/* Tablet (макс. ширина 992px) */
+@media (max-width: 992px) {
+  .container {
+    flex-wrap: wrap;
+  }
+  .box {
+    flex: 0 0 48%; /* по 2 коробки в ряд */
+  }
+}
+
+/* Mobile (макс. ширина 576px) */
+@media (max-width: 576px) {
+  .box {
+    flex: 0 0 100%; /* все коробки в колонку */
+  }
+}
